@@ -1,0 +1,53 @@
+{
+  "doctype": "DocType",
+  "name": "Material GRN",
+  "module": "BuildStack",
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "grn_no",
+      "fieldtype": "Data",
+      "label": "GRN #",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "material",
+      "fieldtype": "Data",
+      "label": "Material",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "supplier",
+      "fieldtype": "Data",
+      "label": "Supplier",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "quantity",
+      "fieldtype": "Float",
+      "label": "Quantity",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "in_list_view": 1,
+      "reqd": 1,
+      "options": "Approved\nPending\nCompleted"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ]
+}

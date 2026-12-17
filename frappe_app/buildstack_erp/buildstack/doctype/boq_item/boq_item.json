@@ -1,0 +1,53 @@
+{
+  "doctype": "DocType",
+  "name": "BOQ Item",
+  "module": "BuildStack",
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "boq_code",
+      "fieldtype": "Data",
+      "label": "BOQ Code",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "work_item",
+      "fieldtype": "Data",
+      "label": "Work Description",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "unit",
+      "fieldtype": "Data",
+      "label": "Unit",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "estimated_cost",
+      "fieldtype": "Float",
+      "label": "Estimate (INR)",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "in_list_view": 1,
+      "reqd": 1,
+      "options": "Active\nApproved\nCompleted"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ]
+}

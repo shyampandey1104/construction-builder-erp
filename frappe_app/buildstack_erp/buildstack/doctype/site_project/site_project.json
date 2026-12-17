@@ -1,0 +1,53 @@
+{
+  "doctype": "DocType",
+  "name": "Site Project",
+  "module": "BuildStack",
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "project_code",
+      "fieldtype": "Data",
+      "label": "Site Code",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "project_name",
+      "fieldtype": "Data",
+      "label": "Project Name",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "location",
+      "fieldtype": "Data",
+      "label": "City / Location",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "budget_lakhs",
+      "fieldtype": "Float",
+      "label": "Budget (Lakhs)",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "in_list_view": 1,
+      "reqd": 1,
+      "options": "In Progress\nActive\nCompleted\nPending"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ]
+}

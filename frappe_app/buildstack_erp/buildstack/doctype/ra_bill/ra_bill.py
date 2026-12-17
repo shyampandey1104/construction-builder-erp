@@ -1,0 +1,11 @@
+try:
+    from frappe.model.document import Document
+except ImportError:
+    class Document:
+        pass
+
+
+class RaBill(Document):
+    def validate(self):
+        """Domain validation hook before saving RA Bill."""
+        pass
